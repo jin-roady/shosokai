@@ -1,0 +1,66 @@
+@charset "UTF-8";
+#soukai {
+	margin-top: 50px;
+}
+#soukai dl {
+	overflow: hidden;
+}
+#soukai dl dt {
+	width: 250px;
+	float: left;
+	clear: both;
+	line-height: normal;
+	color: #333;
+}
+#soukai dl dd {
+	margin-left: 270px;
+}
+#soukai dl dd ul {
+	list-style-type: none;
+	margin: 0px;
+	padding: 0px;
+}
+#soukai dl dd ul li {
+	margin-bottom: 5px;
+	font-size: 0.9em;
+	padding-left: 15px;
+}
+#soukai dl dd ul li.youkou {
+	margin-bottom: 10px;
+	font-weight: bold;
+	font-size: 1.2em;
+	padding-left: 0px;
+	border-bottom-width: thin;
+	border-bottom-style: dotted;
+	border-bottom-color: #CCC;
+	padding-bottom: 3px;
+}
+#soukai dl dd ul .program {
+	padding-left: 0px;
+	font-weight: bold;
+	margin-top: 20px;
+}
+#soukai dl dd ul li.moushikomi {
+	margin-bottom: 10px;
+	font-weight: bold;
+	font-size: 1.2em;
+	padding-left: 0px;
+	margin-top: 30px;
+	margin-left: 0px;
+}
+.fa.fa-map-marker {
+	padding-left: 4px;
+	padding-right: 3px;
+}
+table tr td      {
+	text-align: center;
+	border: thin solid #999;
+}
+table {
+	border-top-width: thin;
+	border-right-width: thin;
+	border-bottom-width: thin;
+	border-left-width: thin;
+	border-top-style: solid;
+	border-top-color: #999;
+}

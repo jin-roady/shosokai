@@ -1,0 +1,14 @@
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+<section id="side_nav">
+  <ul>
+    <li><a href="../aisatsu.html"><i class="fa fa-chevron-right" aria-hidden="true"></i>会長挨拶</a></li>
+    <li><a href="../enkaku.html"><i class="fa fa-chevron-right" aria-hidden="true"></i>沿革</a></li>
+    <li><a href="../kaisoku.html"><i class="fa fa-chevron-right" aria-hidden="true"></i>会則</a></li>
+    <li><a href="../event.html"><i class="fa fa-chevron-right" aria-hidden="true"></i>年間行事予定</a></li>
+    <li><a href="../yakuin.html"><i class="fa fa-chevron-right" aria-hidden="true"></i>役員紹介</a></li>
+    <li><a href="../shibu_kennai.html"><i class="fa fa-chevron-right" aria-hidden="true"></i>支部一覧 (県内)</a></li>
+    <li><a href="../shibu_kengai.html"><i class="fa fa-chevron-right" aria-hidden="true"></i>支部一覧 (県外)</a></li>
+    <li><a href="../anniversary.html"><i class="fa fa-chevron-right" aria-hidden="true"></i>周年記念事業について</a></li>
+  </ul>
+</section>

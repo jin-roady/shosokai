@@ -1,0 +1,182 @@
+@charset "UTF-8";
+#kaisoku {
+}
+#kaisoku dl.sousoku {
+	margin-bottom: 50px;
+	overflow: hidden;
+}
+#kaisoku dl.sousoku dt.title_shou{
+	font-weight: bold;
+	width: 4em;
+	float: left;
+	margin-bottom: 10px;
+}
+#kaisoku dl.sousoku dd.title_sub{
+	font-weight: bold;
+	margin-bottom: 10px;
+	margin-left: 4em;
+}
+#kaisoku .sousoku dt {
+	float: left;
+	width: 4em;
+	margin-bottom: 5px;
+}
+#kaisoku .sousoku dd {
+	margin-bottom: 5px;
+	margin-left: 4em;
+}
+#kaisoku dl.kaiin {
+	margin-bottom: 50px;
+	overflow: hidden;
+}
+#kaisoku dl.kaiin dt.title_shou{
+	font-weight: bold;
+	width: 4em;
+	float: left;
+	margin-bottom: 10px;
+}
+#kaisoku dl.kaiin dd.title_sub{
+	font-weight: bold;
+	margin-bottom: 10px;
+	margin-left: 4em;
+}
+#kaisoku .kaiin dt {
+	float: left;
+	width: 4em;
+	margin-bottom: 5px;
+}
+#kaisoku .kaiin dd {
+	margin-bottom: 5px;
+	margin-left: 4em;
+}
+#kaisoku .kaiin dd p{
+	margin-bottom: 5px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-left: 0px;
+	padding: 0px;
+}
+#kaisoku dl.yakuin {
+	margin-bottom: 50px;
+	overflow: hidden;
+}
+#kaisoku dl.yakuin dt.title_shou{
+	font-weight: bold;
+	width: 4em;
+	float: left;
+	margin-bottom: 10px;
+}
+#kaisoku dl.yakuin dd.title_sub{
+	font-weight: bold;
+	margin-bottom: 10px;
+	margin-left: 4em;
+}
+#kaisoku .yakuin dt {
+	float: left;
+	width: 4em;
+	margin-bottom: 5px;
+}
+#kaisoku .yakuin dd {
+	margin-bottom: 5px;
+	margin-left: 4em;
+}
+#kaisoku .yakuin dd p{
+	margin-bottom: 5px;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+#kaisoku .yakuin dd ol.yakuinsuu  {
+	width: 200px;
+	clear: both;
+	overflow: hidden;
+}
+#kaisoku .yakuin dd ol.yakuinsuu li .right{
+	clear: both;
+	float: right;
+	margin-top: 0px;
+}
+#kaisoku dl.shuukai {
+	margin-bottom: 50px;
+	overflow: hidden;
+}
+#kaisoku dl.shuukai dt.title_shou{
+	font-weight: bold;
+	width: 4em;
+	float: left;
+	margin-bottom: 10px;
+}
+#kaisoku dl.shuukai dd.title_sub{
+	font-weight: bold;
+	margin-bottom: 10px;
+	margin-left: 4em;
+}
+#kaisoku .shuukai dt {
+	float: left;
+	width: 4em;
+	margin-bottom: 5px;
+}
+#kaisoku .shuukai dd {
+	margin-bottom: 5px;
+	margin-left: 4em;
+}
+#kaisoku .shuukai dd p{
+	margin-bottom: 5px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-left: 0px;
+}
+#kaisoku dl.kaikei {
+	margin-bottom: 50px;
+	overflow: hidden;
+}
+#kaisoku dl.kaikei dt.title_shou{
+	font-weight: bold;
+	width: 4em;
+	float: left;
+	margin-bottom: 10px;
+}
+#kaisoku dl.kaikei dd.title_sub{
+	font-weight: bold;
+	margin-bottom: 10px;
+	margin-left: 4em;
+}
+#kaisoku .kaikei dt {
+	float: left;
+	width: 4em;
+	margin-bottom: 5px;
+}
+#kaisoku .kaikei dd {
+	margin-bottom: 5px;
+	margin-left: 4em;
+}
+#kaisoku dl.fusoku {
+	margin-bottom: 50px;
+	overflow: hidden;
+}
+#kaisoku dl.fusoku dt.title_shou{
+	font-weight: bold;
+	width: 4em;
+	float: left;
+	margin-bottom: 10px;
+}
+#kaisoku dl.fusoku dd.title_sub{
+	font-weight: bold;
+	margin-bottom: 10px;
+	margin-left: 4em;
+}
+#kaisoku .fusoku dt {
+	float: left;
+	width: 4em;
+	margin-bottom: 5px;
+}
+#kaisoku .fusoku dd {
+	margin-bottom: 5px;
+	margin-left: 4em;
+}
+#kaisoku .fusoku dd p{
+	margin-bottom: 5px;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}

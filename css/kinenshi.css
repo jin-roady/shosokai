@@ -1,0 +1,28 @@
+@charset "UTF-8";
+#kinenshi dl {
+	overflow: hidden;
+	margin: 0px;
+	padding: 0px;
+}
+#kinenshi dl dt {
+	width: 250px;
+	float: left;
+	clear: both;
+}
+#kinenshi dl dd {
+	margin-left: 280px;
+}
+#kinenshi dl dd table tr td {
+	padding-left: 5px;
+}
+#meibo table tr td   {
+	padding-left: 5px;
+}
+.yobikake {
+	margin-top: 30px;
+}
+.yobikake ul {
+	list-style-type: none;
+	margin: 0px;
+	padding: 0px;
+}

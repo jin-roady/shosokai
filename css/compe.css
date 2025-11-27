@@ -1,0 +1,31 @@
+@charset "UTF-8";
+.gaiyou_gohoukoku .compe_shousai {
+	padding: 0px;
+	width: 600px;
+	margin-top: 30px;
+	margin-right: 0px;
+	margin-bottom: 30px;
+	margin-left: 20px;
+}
+.gaiyou_gohoukoku .compe_shousai dt {
+	float: left;
+	clear: both;
+	margin-bottom: 5px;
+	width: 7em;
+	margin-top: 0px;
+	padding-top: 0px;
+	padding-right: 0px;
+	padding-bottom: 5px;
+	padding-left: 0px;
+}
+.gaiyou_gohoukoku .compe_shousai dd {
+	border-bottom-width: thin;
+	border-bottom-style: dotted;
+	border-bottom-color: #999;
+	margin-bottom: 5px;
+	margin-left: 0px;
+	padding-left: 7em;
+	margin-top: 0px;
+	padding-top: 0px;
+	padding-bottom: 5px;
+}

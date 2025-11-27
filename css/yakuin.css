@@ -1,0 +1,20 @@
+@charset "UTF-8";
+.yakuin {
+	border: thin solid #999;
+	margin-bottom: 20px;
+	font-weight: bold;
+}
+.yakuin tr th {
+	border: thin solid #999;
+}
+.yakuin tr td {
+	border: thin solid #999;
+	padding-left: 10px;
+	padding-top: 5px;
+	padding-bottom: 4px;
+	font-weight: normal;
+}
+.yakuin tr td p {
+	margin: 0px;
+	padding: 0px;
+}
